@@ -5,6 +5,7 @@ Aquest repositori conté informació sobre els diferents programes per poder reb
 - [[Manual d'instal·lació dels drivers pel RTL-SDR de Nooelec]]
 - [[Manual per instal·lar el programa Gqrx]]
 - [[Manual per instal·lar el programa noaa-apt]]
+- [[Manual per instal·lar el programa GPredict]]
 
 ## Manuals d'usuari
 
